@@ -39,7 +39,7 @@ A donut chart showing the distribution of the different SV types characterized i
 #### Fig 3. Size distribution of SVs across SV types
 <img src="images/sv_lengths.png" width="530" alt="sv_len">
 
-Bar-charts displaying the size distribution of each SV types for SVs characterized in the sample. The sizes of tandem duplications cannot be determined by NanoVar.
+Bar-charts displaying the size distribution of each SV types for SVs characterized in the sample.
 
 #### Fig 4. Scatter plot between SV confidence score and read ratio
 <img src="images/scatter1.png" width="530" alt="scatter1">
