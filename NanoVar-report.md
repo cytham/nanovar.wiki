@@ -4,14 +4,16 @@ The NanoVar report is an output file that reports the run details, results summa
 ### i. Run details
 <img src="images/nanovar_run_details.png" width="670" alt="run_details">
 
-This table reports basic information such as the full paths to the input files (sample long-read FASTA and reference genome), the full path to the output filtered VCF file, and the SV score threshold used for the true SV enrichment.
+This table reports basic information such as the full paths to the input files (sample long-read FASTA and reference genome
+), the full path to the output "PASS" VCF file, and the SV score threshold used for the true SV enrichment.
 
 ### ii. Results
 #### Fig 1. Table of output SVs
 [ ![images/table.png](images/table.png) ](images/table.png)
 _Click image to enlarge_
 
-This table contains characterized SV information for the **top 1000 SVs** in the filtered VCF file ranked by confidence score (Column 8). The table can be customized by display order according to any columns, or by searching for specific SVs using the search box. The customized table can be exported in CSV or MS Excel formats, or copied to clipboard as a tab-separated text. Below are descriptions of each column.
+This table contains characterized SV information for the **top 1000 SVs** in the "PASS" VCF file ranked by confidence score
+ (Column 8). The table can be customized by display order according to any columns, or by searching for specific SVs using the search box. The customized table can be exported in CSV or MS Excel formats, or copied to clipboard as a tab-separated text. Below are descriptions of each column.
 
 | Column # | Name | Description |
 | :--- | :--- | :--- |
@@ -42,12 +44,18 @@ Bar-charts displaying the size distribution of each SV types for SVs characteriz
 #### Fig 4. Scatter plot between SV confidence score and read ratio
 <img src="images/scatter1.png" width="530" alt="scatter1">
 
-Scatter plot showing the confidence score and breakend read ratio of each SV characterized in the sample. Each point in the plot represents an SV. Generally, a positive correlation should be observed in the plot. SVs with a breakend read ratio of <0.3 would usually have a confidence score of <2.6 and be removed from the filtered VCF file together with all other SVs that fall below the threshold score (red line).
+Scatter plot showing the confidence score and breakend read ratio of each SV characterized in the sample. Each point in the
+ plot represents an SV. Generally, a positive correlation should be observed in the plot. SVs with a breakend read ratio of <0
+ .3 would usually have a confidence score of <2.6 and be removed from the "PASS" VCF file together with all other SVs that fall
+  below the threshold score (red line).
 
 #### Fig 5. Scatter plot between SV confidence score and read depth
 <img src="images/scatter2.png" width="530" alt="scatter2">
 
-Scatter plot showing the confidence score and supporting read depth of each SV characterized in the sample. Each point in the plot represents an SV. The plot should show a positive correlation between the two variables. SVs with only a single breakend-supporting read should fall below the threshold value of 2.6 (red line) and be removed from the filtered VCF file together with all other SVs that fall below the threshold score.
+Scatter plot showing the confidence score and supporting read depth of each SV characterized in the sample. Each point in the
+ plot represents an SV. The plot should show a positive correlation between the two variables. SVs with only a single breakend
+ -supporting read should fall below the threshold value of 2.6 (red line) and be removed from the "PASS" VCF file together with
+  all other SVs that fall below the threshold score.
 
 ### iii. Quality control (QC) statistics
 #### Fig 6. Distribution of read lengths of input FASTA
@@ -58,4 +66,8 @@ Histogram showing the distribution of read lengths of the long reads from the in
 #### Fig 7. Depth of coverage across genome
 <img src="images/depth_of_coverage.png" width="530" alt="depth">
 
-This plot shows the estimated depth of coverage across the reference genome by mapped long reads of the input sample. The curve is estimated from calculating the read depth across 10000 random points in the reference genome. Ideally, the plot should look similar to the one shown here or has a curve that is shifted more toward the right. For comprehensive SV discovery, the peak of the curve should be more than or close to 4X depth of coverage as shown in the plot here.
+This plot shows the estimated depth of coverage across the reference genome by mapped long reads of the input sample. The curve
+ is estimated from calculating the read depth across 10000 random points in the reference genome. Ideally, the plot should look
+  similar to the one shown here or has a curve that is shifted more toward the right. For comprehensive SV discovery, the peak
+   of the curve should be more than or close to 4X depth of coverage as shown in the plot here or 8X depth for better
+    resolution of heterozygous SVs.
