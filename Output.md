@@ -28,9 +28,9 @@ Each line in the VCF file body represents a novel adjacency. Below are descripti
 | 1 | SVTYPE | SV type classification. |
 | 2 | END | Coordinate of the right breakend of the novel adjacency. |
 | 3 | SVLEN | Approximated length of SV in base pairs. |
-| 5 | SR | Number of supporting reads covering the novel adjacency. |
-| 6 | NN | Neural network probability score before Phred conversion to QUAL confidence scores.|
-| 7 | SV2 | Only for BND SV type. It indicates a translocation (TLO) or transposition (TPO) event. |
+| 4 | SR | Number of supporting reads covering the novel adjacency. |
+| 5 | NN | Neural network probability score before Phred conversion to QUAL confidence scores.|
+| 6 | SV2 | Only for BND SV type. It indicates a translocation (TLO) or transposition (TPO) event. |
 
 _Note that columns are separated by semi-colons ";"._
 
