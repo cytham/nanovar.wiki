@@ -1,7 +1,7 @@
 # NanoVar
 
 NanoVar is a structural variant (SV) caller that uses low-depth long-read sequencing such as Oxford Nanopore Technologies (ONT
-). It performs both long-read mapping (using HS-BLASTN) and SV discovery in a single pipeline. NanoVar can produce rapid and
+). It performs both long-read mapping (using minimap2 and HS-BLASTN) and SV discovery in a single pipeline. NanoVar can produce rapid and
  accurate results by employing shallow (4x depth - homozygous SVs, 8x depth - heterozygous SVs) whole genome long-read sequencing
   data, which saves time and sequencing cost, especially for large-scale cohort SV-association studies or clinical SV
    investigations. NanoVar is able to characterize the main SV classes (Novel-insertion, transposition, translocation, deletion, 
