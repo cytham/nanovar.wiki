@@ -1,6 +1,6 @@
 ### NanoVar inputs
 #### Mandatory postional arguments
-* Long-read FASTQ/FASTA file
+* Long-read FASTQ/FASTA file or Mapped BAM file
 * Reference genome in FASTA format (e.g. GRCH38 Human reference genome hg38)
 * Working directory
 #### Recommended arguments
@@ -34,18 +34,13 @@ Optional arguments:
 | -p, --splitpct   | FLOAT      | minimum percentage of unmapped bases within a long read to be considered as a split-read. 0.05<=p<=0.50 [0.05] |
 | -a, --minalign   | INT        | minimum alignment length for single alignment reads. [200] |
 | -b, --buffer     | INT        | nucleotide length buffer for SV breakend clustering. [50] |
-| -s, --score      | FLOAT      | score threshold for defining PASS/FAIL SVs in VCF. Default score 2.6 was derived from simulated analysis. [2.6] |
+| -s, --score      | FLOAT      | score threshold for defining PASS/FAIL SVs in VCF. Default score 1.0 was derived from simulated analysis. [1.0] |
 | --mdb            | mdb_path   | Specify path to 'makeblastdb' executable |
 | --wmk            | wmk_path   | Specify path to 'windowmasker' executable |
 | --hsb            | hsb_path   | Specify path to 'hs-blastn' executable |
-| -t, --threads    | INT [1-54] | number of available threads for use, max=54 [2] |
+| -t, --threads    | INT | number of available threads for use [1] |
 | --force          |  -         | run full pipeline, do not skip any redundant steps (e.g. index generation) |
 | -q, --quiet      |  -         | hide verbose |
 | -h, --help       |  -         | show this help message and exit |
 | -v, --version    |  -         | show version and exit |
 
-
- 
-### Please note
-* The SV score threshold of 1.4 was determined to be optimal based on simulation data testing. However, the score of 2.6 is set
- as the default for slightly higher precision with the expense of little recall.
