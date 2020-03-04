@@ -15,6 +15,7 @@ Tham, CY., Tirado-Magallanes, R., Goh, Y. et al. NanoVar: accurate characterizat
 ### Contents
 1. [Home](https://github.com/cytham/nanovar/wiki)
 2. [Inputs and parameters](https://github.com/cytham/nanovar/wiki/Inputs-and-Parameters)
-3. [NanoVar report](https://github.com/cytham/nanovar/wiki/NanoVar-report)
-4. [Output](https://github.com/cytham/nanovar/wiki/Output)
+3. [Model training](https://github.com/cytham/nanovar/wiki/Model-training)
+4. [NanoVar report](https://github.com/cytham/nanovar/wiki/NanoVar-report)
+5. [Output](https://github.com/cytham/nanovar/wiki/Output)
 
