@@ -10,7 +10,7 @@ NanoVar is a structural variant (SV) caller that uses low-depth long-read sequen
    thereby producing reliable SV output. 
 
 ### Publication
-Submission in progress
+Tham, CY., Tirado-Magallanes, R., Goh, Y. et al. NanoVar: accurate characterization of patients’ genomic structural variants using low-depth nanopore sequencing. Genome Biol 21, 56 (2020). https://doi.org/10.1186/s13059-020-01968-7
 
 ### Contents
 1. [Home](https://github.com/cytham/nanovar/wiki)
