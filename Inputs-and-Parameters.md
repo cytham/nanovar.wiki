@@ -32,16 +32,16 @@ Optional arguments:
 | Parameter        | Argument      | Comment |
 | :--------------- | :------------ | :------ |
 | -h, --help       |  -            | show this help message and exit |
-| -x, --data_type  | ont or pacbio | Type of long-read data - Oxford Nanopore (ont) or Pacific Biosciences (pacbio). [ont] |
-| -f, --filter_bed | path          | BED file with genomic regions to be excluded. (e.g. telomeres and centromeres). Either specify name of in-built reference genome filter (i.e. hg38, hg19, mm10) or provide FULL path to own BED file. [None] |
-| -c, --mincov     | INT           | minimum number of reads required to call a breakend. [2] |
-| -l, --minlen     | INT           | minimum length of SV to be detected. [25] |
+| -x, --data_type  | ont or pacbio | Type of long-read data - Oxford Nanopore (ont) or Pacific Biosciences (pacbio) [ont] |
+| -f, --filter_bed | path          | BED file with genomic regions to be excluded. (e.g. telomeres and centromeres) Either specify name of in-built reference genome filter (i.e. hg38, hg19, mm10) or provide FULL path to own BED file. [None] |
+| -c, --mincov     | INT           | minimum number of reads required to call a breakend [2] |
+| -l, --minlen     | INT           | minimum length of SV to be detected [25] |
 | -p, --splitpct   | FLOAT         | minimum percentage of unmapped bases within a long read to be considered as a split-read. 0.05<=p<=0.50 [0.05] |
-| -a, --minalign   | INT           | minimum alignment length for single alignment reads. [200] |
-| -b, --buffer     | INT           | nucleotide length buffer for SV breakend clustering. [50] |
+| -a, --minalign   | INT           | minimum alignment length for single alignment reads [200] |
+| -b, --buffer     | INT           | nucleotide length buffer for SV breakend clustering [50] |
 | -s, --score      | FLOAT         | score threshold for defining PASS/FAIL SVs in VCF. Default score 1.0 was estimated from simulated analysis. [1.0] |
-| --homo           | FLOAT         | Lower limit of a breakend read ratio to classify a homozygous state. i.e. Any breakend with homo<=ratio<=1.00 is classified as homozygous. [0.75] |
-| --hetero         | FLOAT         | Lower limit of a breakend read ratio to classify a heterozygous state. i.e. Any breakend with hetero<=ratio<homo is classified as heterozygous. [0.35] |
+| --homo           | FLOAT         | Lower limit of a breakend read ratio to classify a homozygous state. i.e. Any breakend with homo<=ratio<=1.00 is classified as homozygous [0.75] |
+| --hetero         | FLOAT         | Lower limit of a breakend read ratio to classify a heterozygous state. i.e. Any breakend with hetero<=ratio<homo is classified as heterozygous [0.35] |
 | --debug          | -             | run in debug mode |
 | --force          |  -            | run full pipeline, do not skip any redundant steps (e.g. index generation) |
 | -v, --version    |  -            | show version and exit |
