@@ -4,7 +4,7 @@
 | .nanovar.total.vcf  | VCF file | Total SV output produced as a result of clustered _novel adjacencies_ observed in long read alignments (May contain high false positive SVs). |
 | .nanovar.pass.vcf   | VCF file | A high confident subset of SVs from the total.vcf file which were filtered by the score threshold (Basically enriched for true SVs). |
 | .nanovar.pass.report.html | HTML report  | A summary report for convenient viewing of run overview and statistics of results. |
-| sv_support_reads.tsv | TSV file | A tab-delimited file that associates "SV-ID" for each SV to its supporting reads (See below). |
+| sv_support_reads.tsv | TSV file | A tab-delimited file that associates "SV-ID" for each SV to its supporting reads ([See below](###-sv_support_reads.tsv-file)). |
 
 ### VCF files
 Each line in the VCF file body represents a novel adjacency. Below are descriptions of each column.
