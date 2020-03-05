@@ -32,7 +32,7 @@ This table contains characterized SV information for the **top 1000 SVs** in the
 | 10 | No. of breakend-opp reads | Number of long-reads NOT supporting the/both breakend(s). |
 | 11 | Breakend read ratio | Calculated by Sup-reads/(Sup-reads + Opp-reads) |
 | 12 | Approximated genotype | Approximate SV genotype (1/1 - Homozygous, 0/1 - Heterozygous). |
-| 13 | SV ID | Assigned SV identification code, where the last 5 characters (e.g. ABC12) can be used to search for its supporting reads in the overlap file (See [Output](https://github.com/cytham/nanovar/wiki/Output)). |
+| 13 | SV ID | Assigned SV identification code which be used to search for its supporting reads in the sv_support_reads file (See [Output](https://github.com/cytham/nanovar/wiki/Output)). |
 
 #### Fig 2. Distribution of SV types
 <img src="images/sv_type_donut.png" width="530" alt="donut">
