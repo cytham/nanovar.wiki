@@ -45,4 +45,4 @@ The sv_support_reads.tsv file allows you to search for the read names of all the
 | nv_SV1-ABCD1 | read_name1\~ABCD1,read_name2\~EFGH2 |
 | nv_SV2-JKLM3 | read_name3\~JKLM3,read_name4\~NOPQ4,read_name5\~RSTU5 |
 
-In order to find out what reads support the SV with SV-ID "nv_SV1-ABCD1", we can search this SV-ID in this file by using regular expression (e.g. `grep "nv_SV1-ABCD1" sv_support_reads.tsv`). The read names of the supporting reads will be separated by commas and appear on the same line as the SV-ID. The indexes (e.g. ABCD1, EFGH2) are an additional identification measure, please ignore it and just used the read names (e.g. read_name1, read_name2).
+In order to find out what reads support the SV with SV-ID "nv_SV1-ABCD1", we can search this SV-ID in this file by using regular expression (e.g. `grep "nv_SV1-ABCD1" sv_support_reads.tsv`). The read names of the supporting reads will appear on the same line as the SV-ID and are separated by commas. The indexes (e.g. ABCD1, EFGH2) are an additional identification measure, please ignore it and just used the read names (e.g. read_name1, read_name2).
