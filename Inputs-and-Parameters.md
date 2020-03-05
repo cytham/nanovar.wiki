@@ -50,9 +50,9 @@ Optional arguments:
 | --model          | path          | specify path to custom-built model |
 | --mm             | path          | specify path to 'minimap2' executable |
 | --st             | path          | specify path to 'samtools' executable |
-| --mdb            | path          | Specify path to 'makeblastdb' executable |
-| --wmk            | path          | Specify path to 'windowmasker' executable |
-| --hsb            | path          | Specify path to 'hs-blastn' executable |
+| --mdb            | path          | specify path to 'makeblastdb' executable |
+| --wmk            | path          | specify path to 'windowmasker' executable |
+| --hsb            | path          | specify path to 'hs-blastn' executable |
 
 
 
