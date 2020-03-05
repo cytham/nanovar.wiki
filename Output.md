@@ -4,7 +4,7 @@
 | .nanovar.total.vcf  | VCF file | Total SV output produced as a result of clustered _novel adjacencies_ observed in long read alignments (May contain high false positive SVs). |
 | .nanovar.pass.vcf   | VCF file | A high confident subset of SVs from the total.vcf file which were filtered by the score threshold (Basically enriched for true SVs). |
 | .nanovar.pass.report.html | HTML report  | A summary report for convenient viewing of run overview and statistics of results. |
-| sv_support_reads.tsv | TSV file | A tab-delimited file that associates "SV-ID" for each SV to its supporting reads ([See below](###sv_support_reads.tsv-file)). |
+| sv_support_reads.tsv | TSV file | A tab-delimited file that associates "SV-ID" for each SV to its supporting reads ([See below](###identifying-the-supporting-reads-of-an-sv)). |
 
 ### VCF files
 Each line in the VCF file body represents a novel adjacency. Below are descriptions of each column.
@@ -37,8 +37,8 @@ _Note that columns are separated by semi-colons ";"._
 ### HTML report
 Please visit the NanoVar report page [here](https://github.com/cytham/nanovar/wiki/NanoVar-report).
 
-### sv_support_reads.tsv file
-This file allows you to search for the names of all the long reads which support a particular SV. Obtain the SV's unique SV-ID from column 3 of the VCF file and search it in the sv_support_reads.tsv file to find all reads which supports the SV. See an example below of the sv_support_reads.tsv file. 
+### Identifying the supporting reads of an SV
+The sv_support_reads.tsv file allows you to search for the read names of all the long reads which support a particular SV. Obtain the SV's unique SV-ID from column 3 of the VCF file and search it in the this file to find all reads which supports the SV. See an example of the sv_support_reads.tsv file below. 
 
 | SV-ID | Supporting_reads (readname\~index1,readname\~index2...) |
 | :--- | :--- |
