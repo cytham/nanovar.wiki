@@ -1,6 +1,6 @@
 ### NanoVar inputs
 #### Mandatory postional arguments
-* Long-read FASTQ/FASTA file or Mapped BAM file
+* Long-read FASTQ/FASTA file or mapped BAM file
 * Reference genome in FASTA format (e.g. GRCH38 Human reference genome hg38)
 * Working directory
 #### Recommended arguments
