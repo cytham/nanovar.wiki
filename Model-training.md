@@ -1,5 +1,3 @@
-# Tutorial for neural network model training 
-
 ## Introduction
 
 The neural network model within the NanoVar SV calling pipeline functions to enrich true SV events based on read mapping characteristics and SV read support information. It provides a score for each SV which advises the confident level of its validity . This model was trained using simulated long-reads generated from a genome with simulated SVs. The model is applicable to real data assuming that the characteristics of real long-reads (e.g. error rate, indels) or genome (e.g . repetitive sequence proportions) are not vastly different from that of simulations. As the simulated long read characteristics were modeled after Oxford Nanopore Technologies (ONT) MinION long reads from a human genome, we believe that the model would be applicable to at least ONT reads sequenced from a human genome. In situations where the model would be less effective, such as using reads from a novel long-read sequencer, we have provided this tutorial for users to train their own model based on the characteristics of their own reads and genome of their organism of interest. We have also provided a brief model assessing method upon training completion and instructions on how to integrate the new model into NanoVar.
@@ -642,7 +640,6 @@ model.save('./my_model.h5', include_optimizer=False)
 ```
 
 A relatively good model performance would look like this:
-
 <img src="images/model_example.png" width="530" alt="example_plot">
 
 The overall gradual increase of train_accuracy and decrease of train_loss across epochs indicate that the training of the model had taken place. The plateau of both the accuracy and loss at high epochs implies that the training has reached its limits and that addition epochs might lead to over-training. The similar trends of test_accuracy and test_loss suggest good validation of the model on the test set. Users can modify the _number of epochs_, _batch number_, _sample size_ and _model structure_ to improve model training and performance. For more information about the neural network training, please visit [Keras](https://keras.io/).
