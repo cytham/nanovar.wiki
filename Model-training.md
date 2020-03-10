@@ -561,7 +561,6 @@ with open('test_set.txt') as f:
 test_array = np.array(test, dtype=np.float64)
 np.random.shuffle(test_array)
 x_tests = np.split(test_array, [23], axis=1)[0]
-# x_tests1 = np.concatenate((x_tests[:, [10]], x_tests[:, [12]], x_tests[:,[20]], x_tests[:,[21]], x_tests[:,[22]]), axis=1)
 y_tests = np.split(test_array, [23], axis=1)[1]
 
 
@@ -608,7 +607,6 @@ for i in range(epoch):
     np.random.shuffle(train_array)
     # Split array for input/output
     x_train = np.split(train_array, [23], axis=1)[0]
-    # x_train1 = np.concatenate((x_train[:, [10]], x_train[:, [12]], x_train[:,[20]], x_train[:,[21]], x_train[:,[22]]), axis=1)
     y_train = np.split(train_array, [23], axis=1)[1]
     # Fit model
     fit = model.fit(x_train, y_train, epochs=1, batch_size=batch, validation_data=(x_tests, y_tests), verbose=0)
@@ -633,13 +631,13 @@ plt.xlabel('Epochs')
 plt.legend(['train_accuracy', 'test_accuracy', 'train_loss', 'test_loss'], loc='upper left')
 plt.show()
 
-# Check if model accuracies and loss for training and test sets are good (See example plot below)
+# Evaluate the model (See example plot below)
 
-# If satisfied with the model's performance, save the model
+# If you are satisfied with the model's training, save the model
 model.save('./my_model.h5', include_optimizer=False)
 ```
 
-A somewhat good model performance would look like this:
+A somewhat good model training would look like this:
 <img src="images/model_example.png" width="530" alt="example_plot">
 
 The overall gradual increase of train_accuracy and decrease of train_loss across epochs indicate that the training of the model had taken place. The plateau of both the accuracy and loss at high epochs implies that the training has reached its limits and that addition epochs might lead to over-training. The similar trends of test_accuracy and test_loss suggest good validation of the model on the test set. Users can modify the _number of epochs_, _batch number_, _sample size_ and _model structure_ to improve model training and performance. For more information about the neural network training, please visit [Keras](https://keras.io/).
