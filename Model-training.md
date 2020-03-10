@@ -639,7 +639,7 @@ plt.show()
 model.save('./my_model.h5', include_optimizer=False)
 ```
 
-A relatively good model performance would look like this:
+A somewhat good model performance would look like this:
 <img src="images/model_example.png" width="530" alt="example_plot">
 
 The overall gradual increase of train_accuracy and decrease of train_loss across epochs indicate that the training of the model had taken place. The plateau of both the accuracy and loss at high epochs implies that the training has reached its limits and that addition epochs might lead to over-training. The similar trends of test_accuracy and test_loss suggest good validation of the model on the test set. Users can modify the _number of epochs_, _batch number_, _sample size_ and _model structure_ to improve model training and performance. For more information about the neural network training, please visit [Keras](https://keras.io/).
