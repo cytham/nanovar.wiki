@@ -652,3 +652,5 @@ nanovar -t num_threads --model /path/to/my_model.h5 /path/to/reads.fa /path/to/g
 
 ## Closing remarks
 Congrats! You have made it to the end. In order to evaluate if your own model is better than the default model, we advice to run both models on our simulated SV benchmark datasets found [here](https://doi.org/10.5281/zenodo.3569479) and compare their performances on a precision-recall plot. 
+
+I hope this tutorial was useful in some way. Thanks for visiting and please contact @cytham for queries.
