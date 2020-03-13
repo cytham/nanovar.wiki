@@ -399,19 +399,22 @@ Use NanoSim to generate simulated long-reads from SV genomes
 cd genomeA
 
 # Run simulator to generate 2.5 million reads from genomeA
-simulator.py genome -rg genomeA.fa -c ../nanosim_model/training -o genomeA_reads.fa -n 2500000 --seed 100 -t num_threads
+simulator.py genome -rg genomeA.fa -c ../nanosim_model/training -o genomeA -n 2500000 --seed 100 -t num_threads
+cat genomeA_aligned_reads.fasta genomeA_unaligned_reads.fasta > genomeA_reads.fasta
 
 # Change directory to genomeB (training_set)
 cd ../genomeB
 
 # Run simulator to generate 2.5 million reads from genomeB
-simulator.py genome -rg genomeB.fa -c ../nanosim_model/training -o genomeB_reads.fa -n 2500000 --seed 100 -t num_threads
+simulator.py genome -rg genomeB.fa -c ../nanosim_model/training -o genomeB -n 2500000 --seed 100 -t num_threads
+cat genomeB_aligned_reads.fasta genomeB_unaligned_reads.fasta > genomeB_reads.fasta
 
 # Change directory to genomeC (training_set)
 cd ../genomeC
 
 # Run simulator to generate 5 million reads from genomeC
-simulator.py genome -rg genomeC.fa -c ../nanosim_model/training -o genomeC_reads.fa -n 5000000 --seed 100 -t num_threads
+simulator.py genome -rg genomeC.fa -c ../nanosim_model/training -o genomeC -n 5000000 --seed 100 -t num_threads
+cat genomeC_aligned_reads.fasta genomeC_unaligned_reads.fasta > genomeC_reads.fasta
 
 # Create combined directory and concatenate reads
 cd ../
@@ -425,19 +428,22 @@ cat ../genomeA/genomeA_reads.fa ../genomeB/genomeB_reads.fa ../genomeC/genomeC_r
 cd genomeA
 
 # Run simulator to generate 500k reads from genomeA
-simulator.py genome -rg genomeA.fa -c ../nanosim_model/training -o genomeA_reads.fa -n 500000 --seed 200 -t num_threads
+simulator.py genome -rg genomeA.fa -c ../nanosim_model/training -o genomeA -n 500000 --seed 200 -t num_threads
+cat genomeA_aligned_reads.fasta genomeA_unaligned_reads.fasta > genomeA_reads.fasta
 
 # Change directory to genomeB (test_set)
 cd ../genomeB
 
 # Run simulator to generate 500k reads from genomeB
-simulator.py genome -rg genomeB.fa -c ../nanosim_model/training -o genomeB_reads.fa -n 500000 --seed 200 -t num_threads
+simulator.py genome -rg genomeB.fa -c ../nanosim_model/training -o genomeB -n 500000 --seed 200 -t num_threads
+cat genomeB_aligned_reads.fasta genomeB_unaligned_reads.fasta > genomeB_reads.fasta
 
 # Change directory to genomeC (test_set)
 cd ../genomeC
 
 # Run simulator to generate 1 million reads from genomeC
-simulator.py genome -rg genomeC.fa -c ../nanosim_model/training -o genomeC_reads.fa -n 1000000 --seed 200 -t num_threads
+simulator.py genome -rg genomeC.fa -c ../nanosim_model/training -o genomeC -n 1000000 --seed 200 -t num_threads
+cat genomeC_aligned_reads.fasta genomeC_unaligned_reads.fasta > genomeC_reads.fasta
 
 # Create combined directory and concatenate reads
 cd ../
@@ -565,8 +571,8 @@ y_tests = np.split(test_array, [23], axis=1)[1]
 
 
 # Setting parameters (Modify to optimize model)
-seed = 1
-epoch = 400
+seed = 11
+epoch = 380
 batch = 100
 sample_size = 8000
 
@@ -609,7 +615,7 @@ for i in range(epoch):
     x_train = np.split(train_array, [23], axis=1)[0]
     y_train = np.split(train_array, [23], axis=1)[1]
     # Fit model
-    fit = model.fit(x_train, y_train, epochs=1, batch_size=batch, validation_data=(x_tests, y_tests), verbose=0)
+    fit = model.fit(x_train, y_train, epochs=1, batch_size=batch, validation_data=(x_tests, y_tests), verbose=1)
     # Record accuracy/loss for evaluation
     acc.append(fit.history['accuracy'])
     val_acc.append(fit.history['val_accuracy'])
