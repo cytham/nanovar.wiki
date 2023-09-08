@@ -1,7 +1,7 @@
 ## NanoVar output files
 | Output file suffix | File type | Description |
 | :--- | :--- | :--- |
-| .nanovar.pass.vcf  | VCF file | A VCF file containing passed SVs. Each line present a single novel adjacency. |
+| .nanovar.pass.vcf  | VCF file | A VCF file containing passed SVs. Each line represents a single novel adjacency. |
 | .nanovar.pass.report.html | HTML report  | A summary report for convenient viewing of run overview and statistics of results ([See below](#html-report)). |
 | sv_support_reads.tsv | TSV file | A tab-delimited file that associates "SV-ID" for each SV to its supporting reads ([See below](#identifying-the-supporting-reads-of-an-sv)). |
 
