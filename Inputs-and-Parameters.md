@@ -12,7 +12,7 @@ Usage:
 nanovar [-h] [-x ont/pacbio] [-f file] [-c int] [-l int] [-p float]
         [-a int] [-b int] [-s float] [--homo float] [--hetero float]
         [--debug] [--force] [-v] [-q] [-t int] [--model path]
-        [--mm path] [--st path] [--mdb path] [--wmk path] [--hsb path]
+        [--mm path] [--st path]
         [FASTQ/FASTA/BAM] [reference_genome] [working_directory]
 
 
@@ -43,17 +43,12 @@ Optional arguments:
 | --homo           | FLOAT         | Lower limit of a breakend read ratio to classify a homozygous state. i.e. Any breakend with homo<=ratio<=1.00 is classified as homozygous [0.75] |
 | --hetero         | FLOAT         | Lower limit of a breakend read ratio to classify a heterozygous state. i.e. Any breakend with hetero<=ratio<homo is classified as heterozygous [0.35] |
 | --debug          | -             | run in debug mode |
-| --force          |  -            | run full pipeline, do not skip any redundant steps (e.g. index generation) |
 | -v, --version    |  -            | show version and exit |
 | -q, --quiet      |  -            | hide verbose |
 | -t, --threads    | INT           | number of available threads for use [1] |
 | --model          | path          | specify path to custom-built model |
 | --mm             | path          | specify path to 'minimap2' executable |
 | --st             | path          | specify path to 'samtools' executable |
-| --mdb            | path          | specify path to 'makeblastdb' executable |
-| --wmk            | path          | specify path to 'windowmasker' executable |
-| --hsb            | path          | specify path to 'hs-blastn' executable |
 
-
-
+* Removed options after v1.5.0: --force, --mdb, --wmk, --hsb
 
