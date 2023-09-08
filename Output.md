@@ -1,8 +1,7 @@
 ## NanoVar output files
 | Output file suffix | File type | Description |
 | :--- | :--- | :--- |
-| .nanovar.total.vcf  | VCF file | Total SV output produced as a result of clustered _novel adjacencies_ observed in long read alignments (May contain high false positive SVs). |
-| .nanovar.pass.vcf   | VCF file | A high confident subset of SVs from the total.vcf file which were filtered by the score threshold (Basically enriched for true SVs). |
+| .nanovar.pass.vcf  | VCF file | A VCF file containing passed SVs |
 | .nanovar.pass.report.html | HTML report  | A summary report for convenient viewing of run overview and statistics of results ([See below](#html-report)). |
 | sv_support_reads.tsv | TSV file | A tab-delimited file that associates "SV-ID" for each SV to its supporting reads ([See below](#identifying-the-supporting-reads-of-an-sv)). |
 
@@ -31,6 +30,7 @@ Each line in the VCF file body represents a novel adjacency. Below are descripti
 | 4 | SR | Number of supporting reads covering the novel adjacency. |
 | 5 | NN | Neural network probability score before Phred conversion to QUAL confidence scores.|
 | 6 | SV2 | Used only for BND SV type. It indicates a translocation (TLO) or transposition (TPO) event. |
+| 7 | TE | Transposable elements that mapped to inserted sequence if present |
 
 _Note that columns are separated by semi-colons ";"._
 
