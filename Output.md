@@ -29,8 +29,9 @@ Each line in the VCF file body represents a novel adjacency. Below are descripti
 | 3 | SVLEN | Approximated length of the SV in base pairs. |
 | 4 | SR | Number of supporting reads covering the novel adjacency. |
 | 5 | NN | Neural network probability score before Phred conversion to QUAL confidence scores.|
-| 6 | SV2 | Used only for BND SV type. It indicates a translocation (TLO) or transposition (TPO) event. |
+| 6 | SV2 | Used only for BND SV type. It indicates a translocation (TRA) or transposition (TPO) event. |
 | 7 | TE | Transposable elements that mapped to inserted sequence, if present |
+| 8 | CHR2 | Second chromosome name for BND SVs |
 
 _Note that columns are separated by semi-colons ";"._
 
