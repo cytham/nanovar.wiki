@@ -1,9 +1,6 @@
 ## About
-The NanoVar report is an output file that reports the run details, results summary, and quality control statistics of a NanoVar
- run. It is a convenient and quick way to visualize results and evaluate the credibility of a run. The report is in HTML format
-  and can be viewed using a web browser (e.g. Chrome, Firefox). Please note that the report is not a standalone file and has to
-   be placed within the specified working directory when it is accessed as it requires other supporting files in the
-    same directory.
+The NanoVar report is a standalone HTML report that presents the run details, results summary, and quality control statistics of a NanoVar
+ run. It is a convenient and quick way to visualize results and evaluate the credibility of a run. The report can be viewed using a web browser (e.g. Chrome, Firefox).
 
 ### i. Run details
 <img src="images/nanovar_run_details.png" width="670" alt="run_details">
